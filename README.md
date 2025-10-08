@@ -1,4 +1,4 @@
-# Mind-s-Mist-RD15-SIC[README.md](https://github.com/user-attachments/files/22786429/README.md)
+# Mind-s-Mist-RD15-SIC
 # 🧠 Plataforma de Análisis Multifuente para Factores de Riesgo de Alzheimer
 
 > **Stack:** ⚛️ React + ▲ Next.js (🟦 TypeScript) · 🐍 Python (FastAPI) · 🎛️ React Three Fiber (WebGL/3D)  
